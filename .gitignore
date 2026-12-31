@@ -1,0 +1,15 @@
+# compiled classes
+out/
+*.class
+
+# data created when the program runs
+data/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
